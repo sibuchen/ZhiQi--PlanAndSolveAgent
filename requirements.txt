@@ -1,0 +1,11 @@
+# 项目依赖列表
+# pip install -r requirements.txt
+
+# 调用LLM=API=HTTP=需要HTTP库
+requests
+# 一个强大的AI搜索API客户端（获取API:https://www.tavily.com/），用于获取实时的网络搜索结果 要学会站在巨人的肩膀上~
+tavily-python
+# OpenAI官方提供的Python SDK，用于调用GPT等大语言模型服务
+openai
+# 你也不想你的小秘密被别人看到吧~
+python-dotenv

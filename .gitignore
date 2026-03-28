@@ -1,0 +1,120 @@
+# Environments
+.env
+.env.*
+!.envDemo.txt
+.venv
+env/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Application logs
+*.log
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Local configuration overrides (if any)
+secrets.py
+*.local.py
+
+# Local databases (Memory/History)
+*.db
+*.sqlite
+*.sqlite3
+
+# Test data & development logs
+test/*.txt
+test/*.log
+temp/
+
+# Python version management
+.python-version
+
+# Node-based tools (if you use them later)
+node_modules/
+
+# 编译器/静态分析缓存
+.mypy_cache/
+.ruff_cache/
+.pyre_configuration
+
+# 临时文件与备份
+*.bak
+*.tmp
+*.temp
+*~
+
+# 编辑器特定文件 (补全)
+*.user
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Jupyter Notebook 缓存 (如果后续会用到)
+.ipynb_checkpoints/
+
+# 操作系统临时文件 (补全)
+[Dd]esktop.ini
+
+
+!test/show1.txt
+
+
+
+
+
